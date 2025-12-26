@@ -16,11 +16,31 @@
             <input type="text" id="bottom-text" placeholder="Bottom Text" />
             <input type="text" id="image-url" placeholder="Image URL" />
             <button type="submit">Generate Meme</button>
+            <button type="button" id="clear-btn">Clear</button>
+            
+            <select id="font-style">
+  <option value="Impact">Impact</option>
+  <option value="Arial">Arial</option>
+  <option value="Comic Sans MS">Comic Sans</option>
+  <option value="Courier New">Courier</option>
+</select>
+
+<input type="color" id="text-color" value="#ffffff" />
+<input type="range" id="text-size" min="20" max="100" value="48" />
+
         </form>
         <div id="meme-display">
             <!-- Generated meme will appear here -->
         </div>
     </div>
+
+      <aside id="history">
+    <h3>History</h3>
+    <div id="history-list"></div>
+  </aside>
+</div>
+
+
     <script src="meme.js"></script>
 </body>
 </html>

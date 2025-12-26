@@ -1,54 +1,61 @@
-#meme-generator {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    font-family: Arial, sans-serif;
-    margin: 20px;
-    padding: 20px;
-}
 body {
-  background: linear-gradient(135deg, #3dcbe7, #4cc0c0, #0d3c7a);
-  height: 100vh;
   margin: 0;
+  height: 100vh;
+  background: linear-gradient(135deg, #3dcbe7, #4cc0c0, #0d3c7a);
+  font-family: Arial, sans-serif;
 }
 
-h1 {
-    text-align: center;
-    color: #49c7c5;
-    margin-bottom: 20px;
-    font-size: 2em;
-    padding: auto;
-    background-color: rgb(4, 4, 4);
+#app {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+#meme-generator {
+  flex: 1;
+  text-align: center;
 }
 
 form {
-    background: linear-gradient(135deg, #e0f7fa 0%, #80cbc4 100%);
-    padding: 16px 20px;
-    border: 2.5px solid #49c7c5;
-    border-radius: 32px;
-    max-width: 500px;
-    margin: 32px auto;
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
+  background: linear-gradient(135deg, #e0f7fa, #80cbc4);
+  padding: 16px;
+  border-radius: 20px;
+  max-width: 420px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
 }
-form:focus-within {
-    border-color: #3db073;
-    box-shadow: 0 12px 40px rgba(12, 127, 242, 0.22);
+
+button {
+  background: #49c7c5;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
 }
 
 button:hover {
-    color: rgb(21, 142, 229);
-    background-color: rgb(9, 9, 9);
-    cursor: pointer;
+  background: black;
 }
-button {
-    background-color: #49c7c5;
-    color: white;
-    border: none;
-    padding: 12px;
-    border-radius: 8px;
-    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
-    font-size: 1em;
-    transition: background-color 0.3s, color 0.3s;
+
+#meme-display canvas {
+  max-width: 100%;
+  margin-top: 15px;
+}
+
+#history {
+  width: 200px;
+  background: rgba(0,0,0,0.3);
+  color: white;
+  padding: 10px;
+  border-radius: 12px;
+}
+
+#history img {
+  width: 100%;
+  margin-bottom: 8px;
+  cursor: pointer;
+  border-radius: 6px;
 }
